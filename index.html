@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Học Viện Cầu Vồng - Board Game Giáo Dục</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="./bg-removebg-preview.png" onclick="showPage('home')" alt="Học Viện Cầu Vồng Logo" class="logo-img">
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#" onclick="showPage('home')" class="nav-link active">Trang Chủ</a></li>
+                    <li><a href="#" onclick="showPage('about')" class="nav-link">Giới Thiệu</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Thành Phần</a>
+                        <div class="dropdown-content">
+                            <a href="#" onclick="showPage('components')">Nhân Vật (12)</a>
+                            <a href="#" onclick="showPage('cards')">Hỗn Loạn (21)</a>
+                            <a href="#" onclick="showPage('sets')">Trang Bị (31)</a>
+                            <a href="#" onclick="showPage('others')">Thành Phần Khác</a>
+                        </div>
+                    </li>
+                    <li><a href="#" onclick="showPage('rules')" class="nav-link">Luật Chơi</a></li>
+                    <li><a href="#" onclick="showPage('team')" class="nav-link">Nhóm</a></li>
+                    <li><a href="#" onclick="showPage('contact')" class="nav-link">Liên Hệ</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div id="home" class="page active">
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="hero-background">
+                <div class="hero-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                    <div class="shape shape-4"></div>
+                </div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-badge">✨ Board Game Giáo Dục ✨</div>
+                <h1 class="hero-title">
+                    <img class="hero-title-image" src="./bg-removebg-preview.png" alt="Học Viện Cầu Vồng"/>
+                </h1>
+                <p class="hero-description">
+                    Trò chơi board game giáo dục nhằm giúp người chơi hiểu rõ hơn về bạo lực,
+                    bao gồm nguyên nhân, hậu quả, và giải pháp khác phục
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="showPage('components')">
+                        <span>Khám Phá Ngay</span>
+                        <span class="btn-icon">→</span>
+                    </button>
+                    <button class="btn btn-secondary" onclick="showPage('rules')">
+                        <span>Xem Luật Chơi</span>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-icon">⏱️</div>
+                        <div class="stat-value">30-60</div>
+                        <div class="stat-label">Phút</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-value">2-6</div>
+                        <div class="stat-label">Người Chơi</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">🎯</div>
+                        <div class="stat-value">10+</div>
+                        <div class="stat-label">Tuổi</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES SECTION -->
+        <section class="features-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Tại Sao Chọn Học Viện Cầu Vồng?</h2>
+                    <p class="section-subtitle">Trò chơi kết hợp giải trí và giáo dục một cách hoàn hảo</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🎓</div>
+                        <h3 class="feature-title">Giáo Dục Sâu Sắc</h3>
+                        <p class="feature-description">Học về bạo lực, nguyên nhân và cách phòng tránh thông qua trải
+                            nghiệm thực tế</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎮</div>
+                        <h3 class="feature-title">Gameplay Hấp Dẫn</h3>
+                        <p class="feature-description">Cơ chế chơi thú vị kết hợp tư duy chiến lược và làm việc nhóm</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💭</div>
+                        <h3 class="feature-title">Phát Triển Tư Duy</h3>
+                        <p class="feature-description">Rèn luyện kỹ năng phản biện, giải quyết vấn đề và giao tiếp</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌟</div>
+                        <h3 class="feature-title">Phù Hợp Mọi Lứa Tuổi</h3>
+                        <p class="feature-description">Thiết kế dễ hiểu cho trẻ em từ 8 tuổi trở lên</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GAME INFO SECTION -->
+        <section class="game-info-section">
+            <div class="container">
+                <div class="game-info-grid">
+                    <div class="game-info-content">
+                        <div class="info-badge">🎯 Mục Tiêu Game</div>
+                        <h2 class="info-title">Học Hỏi Qua Trải Nghiệm</h2>
+                        <p class="info-description">
+                            Học Viện Cầu Vồng là một trò chơi board game giáo dục nhằm giúp người chơi
+                            (đặc biệt là trẻ em) hiểu rõ hơn về bạo lực, các nguyên nhân gây ra, hậu quả
+                            của nó, và các giải pháp khác phục.
+                        </p>
+                        <p class="info-description">
+                            Thông qua gameplay tương tác và thú vị, trò chơi này khuyến khích suy tư chứng
+                            tỏ và giúp người chơi phát triển kỹ năng xã hội, tư duy phản biện, và khả năng
+                            giải quyết vấn đề.
+                        </p>
+                        <div class="info-features">
+                            <div class="info-feature-item">
+                                <span class="check-icon">✓</span>
+                                <span>Phát triển tư duy phản biện</span>
+                            </div>
+                            <div class="info-feature-item">
+                                <span class="check-icon">✓</span>
+                                <span>Tăng cường kỹ năng xã hội</span>
+                            </div>
+                            <div class="info-feature-item">
+                                <span class="check-icon">✓</span>
+                                <span>Hiểu biết về bạo lực và cách phòng tránh</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="game-info-specs">
+                        <div class="specs-card">
+                            <h3 class="specs-title">Thông Số Game</h3>
+                            <div class="specs-list">
+                                <div class="spec-item">
+                                    <div class="spec-icon">👥</div>
+                                    <div class="spec-content">
+                                        <div class="spec-label">Số Người Chơi</div>
+                                        <div class="spec-value">2-6 người</div>
+                                    </div>
+                                </div>
+                                <div class="spec-item">
+                                    <div class="spec-icon">🎂</div>
+                                    <div class="spec-content">
+                                        <div class="spec-label">Độ Tuổi</div>
+                                        <div class="spec-value">10+ tuổi</div>
+                                    </div>
+                                </div>
+                                <div class="spec-item">
+                                    <div class="spec-icon">⏱️</div>
+                                    <div class="spec-content">
+                                        <div class="spec-label">Thời Gian Chơi</div>
+                                        <div class="spec-value">30-60 phút</div>
+                                    </div>
+                                </div>
+                                <div class="spec-item">
+                                    <div class="spec-icon">📊</div>
+                                    <div class="spec-content">
+                                        <div class="spec-label">Độ Phức Tạp</div>
+                                        <div class="spec-value">Dễ - Trung Bình</div>
+                                    </div>
+                                </div>
+                                <div class="spec-item">
+                                    <div class="spec-icon">🏷️</div>
+                                    <div class="spec-content">
+                                        <div class="spec-label">Thể Loại</div>
+                                        <div class="spec-value">Giáo Dục, Xã Hội</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+    <!-- ===== ABOUT PAGE ===== -->
+    <div id="about" class="page">
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Giới Thiệu Chi Tiết</h1>
+                <p class="page-subtitle">Tìm hiểu sâu hơn về trò chơi và mục tiêu giáo dục</p>
+            </div>
+        </section>
+        <section class="container">
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-card-icon">📚</div>
+                    <h3 class="about-card-title">Về Bạo Lực</h3>
+                    <p class="about-card-text">
+                        Bạo lực là một vấn đề xã hội toàn cầu ảnh hưởng đến hàng triệu người mỗi ngày.
+                        Học Viện Cầu Vồng được thiết kế để giúp thanh thiếu niên hiểu sâu hơn về các
+                        nguyên nhân gây ra bạo lực, những hậu quả tích cực và tiêu cực, cũng như các
+                        cách tiếp cận để giải quyết và phòng chống bạo lực.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">🎯</div>
+                    <h3 class="about-card-title">Cách Chơi</h3>
+                    <p class="about-card-text">
+                        Mỗi lượt, người chơi sẽ học về một khía cạnh khác nhau của bạo lực - từ nguyên
+                        nhân, hậu quả, đến giải pháp. Bằng cách tương tác với các thẻ, tranh luận với
+                        các người chơi khác, và giải quyết các tình huống thực tế, người chơi sẽ phát
+                        triển sự hiểu biết toàn diện về vấn đề này.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">🌟</div>
+                    <h3 class="about-card-title">Kết Quả Học Tập</h3>
+                    <p class="about-card-text">
+                        Sau khi chơi xong, người chơi sẽ có hiểu biết rõ ràng về: nguyên nhân gây ra
+                        bạo lực, những tác động của bạo lực đối với cá nhân và xã hội, cũng như các
+                        biện pháp khác phục và phòng chống bạo lực hiệu quả.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ===== COMPONENTS PAGE ===== -->
+    <div id="components" class="page">
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Nhân vật trong Học Viện Cầu Vồng</h1>
+                <p class="page-subtitle">Giữa một thung lũng lơ lửng trên mây, tồn tại Học viện Cầu Vồng – nơi nuôi
+                    dưỡng tài năng, cảm xúc và sức mạnh của những người trẻ mang trong mình màu sắc của thế giới. Ngôi
+                    trường ấy được tạo nên từ bảy màu cầu vồng, mỗi màu đại diện cho một con người, một tính cách và một
+                    sức mạnh riêng biệt.</p>
+            </div>
+        </section>
+        <section class="container">
+            <div class="components-grid" id="galleryGrid">
+
+            </div>
+        </section>
+    </div>
+
+    <div id="cards" class="page">
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Thẻ hỗn loạn Học Viện Cầu Vồng</h1>
+                <p class="page-subtitle">Giữa một thung lũng lơ lửng trên mây, tồn tại Học viện Cầu Vồng – nơi nuôi
+                    dưỡng tài năng và sức mạnh.</p>
+            </div>
+        </section>
+        <section class="container">
+            <div class="cards-grid" id="cardGrid">
+                <!-- Các thẻ sẽ được thêm vào đây -->
+            </div>
+        </section>
+    </div>
+
+    <div id="sets" class="page">
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Thẻ trang bị Học Viện Cầu Vồng</h1>
+                <p class="page-subtitle">Giữa một thung lũng lơ lửng trên mây, tồn tại Học viện Cầu Vồng – nơi nuôi
+                    dưỡng tài năng và sức mạnh.</p>
+            </div>
+        </section>
+        <section class="container">
+            <div class="cards-grid" id="cardGrid2">
+                <!-- Các thẻ sẽ được thêm vào đây -->
+            </div>
+        </section>
+    </div>
+
+    <div id="others" class="page">
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Thẻ trang bị Học Viện Cầu Vồng</h1>
+                <p class="page-subtitle">Giữa một thung lũng lơ lửng trên mây, tồn tại Học viện Cầu Vồng – nơi nuôi
+                    dưỡng tài năng và sức mạnh.</p>
+            </div>
+        </section>
+        <section class="container">
+            <div class="section-grid" id="sectionGrid">
+                <div class="map-container">
+                    <img src="./section/bando.png" alt="Bản đồ" class="map-image" />
+                </div>
+                <div class="small-images-container">
+                    <img src="./section/-1.png" alt="Section 1" class="small-image" />
+                    <img src="./section/+1.png" alt="Section 2" class="small-image" />
+                    <img src="./section/bus.png" alt="Section 3" class="small-image" />
+                    <img src="./section/hoikynang.png" alt="Section 4" class="small-image" />
+                    <img src="./section/hoinhom.png" alt="Section 5" class="small-image" />
+                    <img src="./section/honloan.png" alt="Section 6" class="small-image" />
+                    <img src="./section/nghihoc.png" alt="Section 7" class="small-image" />
+                    <img src="./section/nhanvat.png" alt="Section 8" class="small-image" />
+                    <img src="./section/totnghiep.png" alt="Section 9" class="small-image" />
+                    <img src="./section/xucxac.png" alt="Section 9" class="small-image" />
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ===== RULES PAGE ===== -->
+    <div id="rules" class="page">
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Luật Chơi Chi Tiết</h1>
+                <p class="page-subtitle">Hướng dẫn đầy đủ cách chơi Học Viện Cầu Vồng</p>
+            </div>
+        </section>
+        <section class="container mt-10">
+            <div class="heyzine-embed">
+                <iframe src="https://heyzine.com/flip-book/ffdaa1fc3e.html" width="100%" height="1000" style="border:0;"
+                    allowfullscreen loading="lazy"></iframe>
+            </div>
+        </section>
+    </div>
+
+    <!-- ===== TEAM PAGE ===== -->
+    <div id="team" class="page">
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Nhóm Tác Giả</h1>
+                <p class="page-subtitle">Gặp gỡ những người đã tạo nên Học Viện Cầu Vồng</p>
+            </div>
+        </section>
+        <section class="container">
+            <div class="team-grid" id="teamGrid">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </section>
+    </div>
+
+    <!-- ===== CONTACT PAGE ===== -->
+    <div id="contact" class="page">
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Liên Hệ Với Chúng Tôi</h1>
+                <p class="page-subtitle">Có câu hỏi? Chúng tôi sẵn sàng lắng nghe!</p>
+            </div>
+        </section>
+        <section class="container">
+            <div class="contact-wrapper">
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Tên Của Bạn</label>
+                        <input type="text" id="name" name="name" class="form-input" placeholder="Nhập tên của bạn"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" name="email" class="form-input" placeholder="example@email.com"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject" class="form-label">Chủ Đề</label>
+                        <input type="text" id="subject" name="subject" class="form-input"
+                            placeholder="Bạn muốn nói về điều gì?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Tin Nhắn</label>
+                        <textarea id="message" name="message" class="form-textarea"
+                            placeholder="Viết tin nhắn của bạn tại đây..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Gửi Tin Nhắn</span>
+                        <span class="btn-icon">→</span>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- MODAL FOR COMPONENT DETAILS -->
+    <div id="componentModal" class="modal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-container">
+            <button class="modal-close" onclick="closeModal()">
+                <span>×</span>
+            </button>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div class="modal-icon">
+                        <img id="modalImage" src="" alt="" class="character-image" />
+                    </div>
+                    <h2 class="modal-title" id="modalTitle"></h2>
+                </div>
+                <p class="modal-description" id="modalDescription"></p>
+                <div class="modal-effect" id="modalEffect"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-main">
+                <div class="footer-brand">
+
+                    <p class="footer-tagline">Board game giáo dục về bạo lực và cách phòng tránh</p>
+                </div>
+                <div class="footer-social">
+                    <h4 class="footer-title">Kết Nối Với Chúng Tôi</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <span>Facebook</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <span>Instagram</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <span>Discord</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Học Viện Cầu Vồng Board Game. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
